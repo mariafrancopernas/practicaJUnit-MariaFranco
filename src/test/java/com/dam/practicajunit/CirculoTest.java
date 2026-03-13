@@ -41,13 +41,11 @@ public class CirculoTest {
      */
     @Test
     public void testCalcularArea() {
-        System.out.println("calcularArea");
-        Circulo instance = new Circulo();
-        double expResult = 0.0;
+        Circulo instance = new Circulo(1);
+        double expResult = Math.PI * 1 * 1;
         double result = instance.calcularArea();
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
+
+        assertEquals(expResult, result, 0.0);
     }
 
     /**
@@ -55,13 +53,11 @@ public class CirculoTest {
      */
     @Test
     public void testCalcularPerimetro() {
-        System.out.println("calcularPerimetro");
-        Circulo instance = new Circulo();
-        double expResult = 0.0;
-        double result = instance.calcularPerimetro();
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
+      Circulo instance = new Circulo(2);
+      double expResult = 2 * Math.PI * 2;
+      double result = instance.calcularPerimetro();
+        assertEquals(expResult, result, 0.01);
+
     }
 
     /**
@@ -69,13 +65,10 @@ public class CirculoTest {
      */
     @Test
     public void testGetRadio() {
-        System.out.println("getRadio");
         Circulo instance = new Circulo();
         double expResult = 0.0;
-        double result = instance.getRadio();
+         double result = instance.getRadio();
         assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
     }
 
     /**
@@ -83,12 +76,10 @@ public class CirculoTest {
      */
     @Test
     public void testSetRadio() {
-        System.out.println("setRadio");
-        double radio = 0.0;
-        Circulo instance = new Circulo();
-        instance.setRadio(radio);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
+       Circulo instance = new Circulo();
+         instance.setRadio(5);
+        double result = instance.getRadio();
+        assertEquals(5, result, 0);
     }
 
     /**
@@ -96,25 +87,20 @@ public class CirculoTest {
      */
     @Test
     public void testMostrarNombre() {
-        System.out.println("mostrarNombre");
-        Circulo instance = new Circulo();
-        instance.mostrarNombre();
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
+    /* Mirara esto*/
+    
     }
-
     /**
      * Test of mostrarRadio method, of class Circulo.
      */
     @Test
     public void testMostrarRadio() {
         System.out.println("mostrarRadio");
-        Circulo circulito = null;
-        double expResult = 0.0;
-        double result = Circulo.mostrarRadio(circulito);
+        Circulo circulito = new Circulo(4);
+         double expResult = 4;
+         double result = Circulo.mostrarRadio(circulito);
+
         assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
     }
-    
+   
 }
